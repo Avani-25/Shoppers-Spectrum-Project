@@ -96,5 +96,5 @@ streamlit run app/Home.py
 - Segments are static: they are not refreshed as new transactions arrive.
 
 ---
-## Tech stack
+## 🛠Tech stack
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, SciPy, Joblib, Streamlit
