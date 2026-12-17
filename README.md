@@ -2,11 +2,11 @@
 Customer segmentation and product recommendations for e-commerce, using RFM analysis, KMeans clustering and item-based collaborative filtering, delivered as a Streamlit app.
 
 ---
-## Problem
+## ⬇Problem
 Online retailers have large volumes of transaction data but need to know who their customers are and what to recommend to them. This project segments customers by Recency, Frequency and Monetary value, and recommends similar products from purchase history.
 
 ---
-## Dataset
+## 📃Dataset
 Online retail transactions (541,909 rows, 8 columns).
 
 ---
@@ -21,7 +21,7 @@ Online retail transactions (541,909 rows, 8 columns).
 Final data: 4,338 customers, 18,532 invoices, 37 countries.
 
 ---
-## Project structure
+## ⚙Project structure
 ```
 Shopper Spectrum/
 ├── data/                         raw and processed data
@@ -43,7 +43,7 @@ Shopper Spectrum/
 ```
 
 ---
-## Methodology
+## 🖨Methodology
 1. **Cleaning:** removed missing CustomerID, cancelled invoices, non-positive quantity or price, and duplicates; added TotalPrice.
 2. **EDA:** country volume, top products, monthly and daily trends, spend per transaction and customer.
 3. **RFM features:** Recency (days since last purchase), Frequency (unique invoices), Monetary (total spend). Log transform (`log1p`) then StandardScaler.
@@ -51,7 +51,7 @@ Shopper Spectrum/
 5. **Recommendation:** customer–product quantity matrix, cosine similarity between products, top 5 most similar returned.
 
 ---
-## Results
+## 📎Results
 **Clustering evaluation**
 
 | Algorithm | Clusters | Silhouette |
@@ -74,11 +74,11 @@ Shopper Spectrum/
 **Recommendation example:** `GREEN VINTAGE SPOT BEAKER` → Blue Vintage Spot Beaker, Pink Vintage Spot Beaker, Potting Shed Candle Citronella, Potting Shed Rose Candle, Pantry Chopping Board.
 
 ---
-## Project Report
+## 📑Project Report
 (https://drive.google.com/drive/folders/1Z7c9y4YMo_HNC5GI9sRhuDXLV-UkSY70)
 
 ---
-## How to run
+## 💻How to run
 ```bash
 python -m venv venv
 venv\Scripts\activate
@@ -90,7 +90,7 @@ streamlit run app/Home.py
 ```
 
 ---
-## Limitations
+## 📌Limitations
 - The data covers one retailer and about one year, and 90% of transactions are from the UK.
 - Item-based similarity can be noisy for products bought by very few customers.
 - Segments are static: they are not refreshed as new transactions arrive.
